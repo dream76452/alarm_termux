@@ -1,0 +1,1 @@
+This is my alarm for termux on the android by qwen. You can run pytho alarm.py and enter time of the calling by alarm and coun of a second of the playing Mozart music. 
